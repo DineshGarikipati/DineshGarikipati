@@ -3,12 +3,12 @@
 **Workato Integration Technical Lead & Solution Architect** · Enterprise Automation · Agentic AI (Genies, Skills, MCP) · Hyderabad, India
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dgttt-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/dgttt)
-![Workato](https://img.shields.io/badge/Workato-4%2B%20years-6366F1?style=flat-square)
+![Workato](https://img.shields.io/badge/Workato-6%2B%20years-6366F1?style=flat-square)
 ![Availability](https://img.shields.io/badge/Available-immediately-34D399?style=flat-square)
 
 I design and build enterprise integrations, business process automations, and AI agents that act on enterprise systems through governed, recipe-based Skills.
 
-- **12+ years** in enterprise IT, including **4+ years of professional Workato delivery** (Globestar Software for Novartis, SymphonyAI Summit, Sonata Software).
+- **12+ years** in enterprise IT, including **6+ years of Workato delivery** (Globestar Software for Novartis, SymphonyAI Summit, Sonata Software).
 - At Novartis I led a **15-member team** building Workato integrations across HRIS, SAP SuccessFactors and ServiceNow, using callable-recipe frameworks, API Management, custom Ruby connectors, the On-Prem Agent and Azure DevOps CI/CD.
 - I have built Workato Genies in Agent Studio since **October 2025**, and since **October 2026** I have run an independent Workato practice focused on Agent Studio, Genies, Knowledge Bases and MCP Servers. The repositories below come from that work.
 
